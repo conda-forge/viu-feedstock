@@ -1,5 +1,5 @@
 context:
-  version: "1.7.0"
+  version: "1.8.0"
 
 package:
   name: viu
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/atanunq/viu/archive/v${{ version }}.tar.gz
-  sha256: a03981b0a6ff8cff88e45d59086380e7cbfd88c5c323d14788a9ae159f1fe552
+  sha256: 4edb8a699533eee0bb2f17ee96d276c43d144ec5b5a3a16c726acaa31d828886
 
 build:
   number: 0
